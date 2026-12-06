@@ -1,0 +1,22 @@
+{
+	"name": "adf-demo-mli",
+	"properties": {
+		"globalParameters": {
+			"email_recipients": {
+				"type": "string",
+				"value": "lihb12366@gmail.com;michael.li042022@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ab7f2386-4044-4a32-8a28-c320e5a4b51a",
+		"tenantId": "9db01122-64d7-4c19-ab26-fbff249ede25"
+	}
+}
