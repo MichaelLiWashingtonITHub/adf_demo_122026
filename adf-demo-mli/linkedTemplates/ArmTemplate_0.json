@@ -846,6 +846,7 @@
 				"activities": [
 					{
 						"name": "read_customer_table",
+						"description": "here is some description\nHello",
 						"type": "Lookup",
 						"dependsOn": [],
 						"policy": {
