@@ -5,9 +5,6 @@
 		"factoryName": {
 			"value": "adf-demo-mli"
 		},
-		"LS_SQL_SERVER_password": {
-			"value": ""
-		},
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"value": "https://storagemli.dfs.core.windows.net/"
 		},
@@ -19,6 +16,9 @@
 		},
 		"LS_SQL_SERVER_properties_typeProperties_userName": {
 			"value": "lihb1234"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://keyvault-demo-mli.vault.azure.net/"
 		}
 	}
 }
